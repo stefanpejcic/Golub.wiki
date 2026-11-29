@@ -1,40 +1,7 @@
 # Keyboard shortcuts
 
-On a Mac, use **⌘** where this page says **Ctrl**. Shortcuts are off while you type in a field.
+The Golub documentation has moved to **[golubmail.com/docs](https://golubmail.com/docs/)**.
 
-## Message list
+This page is now at **[golubmail.com/docs/keyboard-shortcuts](https://golubmail.com/docs/keyboard-shortcuts/)**
 
-| Keys | Action |
-|---|---|
-| ↓ | Open the next message |
-| ↑ | Open the previous message |
-| Ctrl + click | Add or remove a message from the selection |
-| Shift + click | Select a range of messages |
-| Ctrl + A | Select all messages on the page |
-| Esc | Clear the selection, or close the open message |
-
-## Selected or open message
-
-| Keys | Action |
-|---|---|
-| Delete | Delete |
-| A | Archive |
-| S | Move to Spam |
-
-## Composing
-
-| Keys | Action |
-|---|---|
-| Ctrl + Enter | Send |
-| Ctrl + S | Save draft |
-| Esc | Close compose (asks to save unsaved changes) |
-
-## Settings
-
-| Keys | Action |
-|---|---|
-| ↓ | Next section |
-| ↑ | Previous section |
-| Esc | Close settings and go back to mail |
-
-The same list is in Golub under [Settings → Keyboard shortcuts](Settings#keyboard-shortcuts).
+These wiki pages are no longer updated.
